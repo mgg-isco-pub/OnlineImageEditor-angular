@@ -10,36 +10,19 @@ It currently supports
 
 ![image](https://user-images.githubusercontent.com/2321661/160521310-41a181cf-5d4a-4105-9bb5-8ede7b03a2a6.png)
 
+Planned: text styling (size, color, font), export as image and as a JSON *.oie design file, load designs.
+
 For a full list of all the features/ideas to be implemented check the Note.txt that is part of the code - https://github.com/mauriciogracia/OIE-ng/blob/main/Notes.txt 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.0.4.
 
-## Development server
-Download the sourcecode and install all the dependencies (nvm 12)
+## Running
 
-$npm ci
+Requires an old Node version (nvm, Node 12) because the project uses Angular 12.
 
-Then run 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
-
-## Code scaffolding
-
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
-
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm ci
+ng serve   # http://localhost:4200/
+ng test    # unit tests
+```
 
 ## License
 
